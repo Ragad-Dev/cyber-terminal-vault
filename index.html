@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Terminal Vault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="terminal">
+
+    <div class="terminal-header">
+
+      <div class="dots">
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+      </div>
+
+      <h2>CYBER TERMINAL VAULT</h2>
+
+    </div>
+
+    <div class="terminal-body">
+
+      <div class="command-line">
+
+        <span>>></span>
+
+        <input 
+          type="text" 
+          id="noteInput" 
+          placeholder="Enter secret note..."
+        >
+
+        <button id="addBtn">EXECUTE</button>
+
+      </div>
+
+      <div id="notesContainer"></div>
+
+      <!-- Cyber Logs -->
+      <div id="logs"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
